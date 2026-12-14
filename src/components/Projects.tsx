@@ -1,7 +1,9 @@
-import { Chip, Button } from "@heroui/react";
+import { Chip } from "@heroui/react";
 import FadeIn from "./FadeIn";
 
 export default function Projects() {
+  const GITHUB_PROFILE = "https://github.com/Karimel004";
+
   const projects = [
     {
       title: "QuickSeat",
@@ -22,7 +24,7 @@ export default function Projects() {
         { name: "HeroUI", emoji: "🎨" },
         { name: "API Paiement", emoji: "💳" }
       ],
-      link: "#",
+      link: GITHUB_PROFILE,
       color: "bg-indigo-500"
     },
     {
@@ -43,7 +45,7 @@ export default function Projects() {
         { name: "Recharts", emoji: "📊" },
         { name: "Axios/REST API", emoji: "🔗" }
       ],
-      link: "#",
+      link: GITHUB_PROFILE,
       color: "bg-teal-500"
     },
     {
@@ -63,7 +65,7 @@ export default function Projects() {
         { name: "MySQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" },
         { name: "Tailwind CSS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" }
       ],
-      link: "#",
+      link: GITHUB_PROFILE,
       color: "bg-blue-600"
     },
     {
@@ -83,7 +85,7 @@ export default function Projects() {
         { name: "MySQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" },
         { name: "HTML/CSS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" }
       ],
-      link: "#",
+      link: GITHUB_PROFILE,
       color: "bg-emerald-600"
     },
     {
@@ -103,7 +105,7 @@ export default function Projects() {
         { name: "Matplotlib", emoji: "📊" },
         { name: "SQL", emoji: "🗄️" }
       ],
-      link: "#",
+      link: GITHUB_PROFILE,
       color: "bg-purple-600"
     },
     {
@@ -124,7 +126,7 @@ export default function Projects() {
         { name: "HTML5", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" },
         { name: "CSS3", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" }
       ],
-      link: "#",
+      link: GITHUB_PROFILE,
       color: "bg-orange-500"
     }
   ];
@@ -141,8 +143,8 @@ export default function Projects() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((project, index) => (
-            <div 
-              key={index} 
+            <div
+              key={index}
               className="group bg-white dark:bg-[#111111] rounded-3xl border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col"
             >
               <div className={`h-32 w-full ${project.color} bg-opacity-10 dark:bg-opacity-20 flex flex-col items-center justify-center border-b border-gray-100 dark:border-gray-800 group-hover:bg-opacity-20 transition-all`}>
@@ -185,16 +187,14 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <Button 
-                  as="a" 
+                <a
                   href={project.link}
                   target="_blank"
-                  color="default" 
-                  variant="bordered" 
-                  className="w-full font-bold group-hover:border-blue-500 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors"
+                  rel="noopener noreferrer"
+                  className="w-full text-center font-bold py-2.5 px-4 rounded-xl border-2 border-gray-300 dark:border-gray-700 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                 >
-                  Voir sur GitHub / Détails 🐙
-                </Button>
+                  Voir sur GitHub 🐙
+                </a>
               </div>
             </div>
           ))}
